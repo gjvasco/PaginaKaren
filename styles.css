@@ -440,21 +440,27 @@ h3 {
 .split-panel {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
-  align-items: start;
+  gap: 24px;
+  align-items: stretch;
 }
 
 .panel-copy {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
 }
 
 .schedule-badge {
-  background: var(--surface);
+  margin-top: auto;
+  background: var(--bg-alt);
   border: 1px solid var(--border);
   border-left: 4px solid var(--teal);
-  padding: 12px 16px;
+  padding: 14px 16px;
   border-radius: 12px;
   font-size: 15px;
 }
@@ -462,7 +468,15 @@ h3 {
 .options-stack {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
+}
+
+.options-stack .option-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 24px;
 }
 
 .option-footer {
@@ -474,6 +488,10 @@ h3 {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid var(--border);
+}
+
+.option-footer .btn {
+  min-width: 215px;
 }
 
 .big-price {
