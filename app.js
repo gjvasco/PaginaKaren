@@ -118,16 +118,7 @@ function matchesFilter(post) {
 
 function renderBlog() {
   const grid = $("#blog-grid");
-  const status = $("#blog-status");
   if (!grid) return;
-
-  if (state.usingDemo) {
-    status.classList.remove("hidden");
-    status.innerHTML =
-      'Mostrando publicaciones de ejemplo. Para publicar tus propios escritos y videos desde el panel externo, configura tu proyecto de Supabase en <code>supabase-config.js</code> y entra a <a href="admin.html"><strong>admin.html</strong></a>.';
-  } else {
-    status.classList.add("hidden");
-  }
 
   const filtered = state.posts.filter(matchesFilter);
   if (!filtered.length) {
