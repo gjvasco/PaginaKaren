@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Like Slim';
+  src: url('assets/fonts/Like-Slim.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #fafcfb;
   --bg-alt: #f0f7f6;
@@ -25,7 +33,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -164,7 +172,9 @@ a {
 }
 
 h1, h2, h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Like Slim', 'Poppins', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
   color: var(--teal);
   line-height: 1.18;
 }
